@@ -1,9 +1,8 @@
 """Entry for make.fun: one sentence that makes a stranger smile.
 
-This program does one small job. It holds a single sentence about a
-baker who quietly looks after a stranger, then writes that sentence
-to /output/entry.txt exactly as it stands, with nothing added after
-it. No network calls, no environment reads, no subprocesses: the
+This program does one small job. It keeps one sentence about a baker's quiet kindness to a stranger,
+then writes it to /output/entry.txt byte for byte, with nothing
+trailing it. No network calls, no environment reads, no subprocesses: the
 text lives right here in the file, so every run produces the same
 bytes.
 """
